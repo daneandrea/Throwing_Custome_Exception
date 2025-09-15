@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36121.58 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Throwing_Custome_Exception", "Throwing_Custome_Exception\Throwing_Custome_Exception.csproj", "{3F51AB6D-941C-4390-B8A6-5DDFCA3659AB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3F51AB6D-941C-4390-B8A6-5DDFCA3659AB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3F51AB6D-941C-4390-B8A6-5DDFCA3659AB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3F51AB6D-941C-4390-B8A6-5DDFCA3659AB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3F51AB6D-941C-4390-B8A6-5DDFCA3659AB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C4BAE192-703B-4826-B15F-F1CB74A996D9}
+	EndGlobalSection
+EndGlobal
